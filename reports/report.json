@@ -1,0 +1,136 @@
+{
+  "summary": {
+    "mode": "demo",
+    "sources": {
+      "suricata": {
+        "status": "ok",
+        "valid_events": 80,
+        "invalid_lines": 0,
+        "ignored_events": 0
+      },
+      "virustotal": {
+        "status": "ok",
+        "checked_ips": 6
+      }
+    },
+    "dns_threshold": 10,
+    "malicious_threshold": 1,
+    "suspicious_threshold": 2,
+    "matched_ips": 6,
+    "threat_count": 5
+  },
+  "threats": [
+    {
+      "ip": "192.0.2.10",
+      "observed_in_log": true,
+      "dns_count": 23,
+      "peak_dns_per_minute": 20,
+      "alert_count": 1,
+      "max_alert_severity": 1,
+      "vt_malicious": 12,
+      "vt_suspicious": 0,
+      "vt_status": "demo",
+      "reasons": [
+        "DNS_SPIKE",
+        "SURICATA_ALERT",
+        "VT_MALICIOUS"
+      ],
+      "dns_points": 30,
+      "alert_points": 30,
+      "vt_points": 40,
+      "risk_score": 100,
+      "risk_level": "critical",
+      "notification_status": "simulated",
+      "action": "simulate_block_and_notify"
+    },
+    {
+      "ip": "192.0.2.20",
+      "observed_in_log": true,
+      "dns_count": 16,
+      "peak_dns_per_minute": 12,
+      "alert_count": 1,
+      "max_alert_severity": 2,
+      "vt_malicious": 5,
+      "vt_suspicious": 4,
+      "vt_status": "demo",
+      "reasons": [
+        "DNS_SPIKE",
+        "SURICATA_ALERT",
+        "VT_MALICIOUS",
+        "VT_SUSPICIOUS"
+      ],
+      "dns_points": 18,
+      "alert_points": 20,
+      "vt_points": 28,
+      "risk_score": 66,
+      "risk_level": "high",
+      "notification_status": "simulated",
+      "action": "notify"
+    },
+    {
+      "ip": "198.51.100.30",
+      "observed_in_log": true,
+      "dns_count": 12,
+      "peak_dns_per_minute": 10,
+      "alert_count": 1,
+      "max_alert_severity": 2,
+      "vt_malicious": 0,
+      "vt_suspicious": 1,
+      "vt_status": "demo",
+      "reasons": [
+        "DNS_SPIKE",
+        "SURICATA_ALERT"
+      ],
+      "dns_points": 15,
+      "alert_points": 20,
+      "vt_points": 2,
+      "risk_score": 37,
+      "risk_level": "medium",
+      "notification_status": "not_required",
+      "action": "manual_review"
+    },
+    {
+      "ip": "198.51.100.40",
+      "observed_in_log": true,
+      "dns_count": 3,
+      "peak_dns_per_minute": 2,
+      "alert_count": 1,
+      "max_alert_severity": 3,
+      "vt_malicious": 1,
+      "vt_suspicious": 0,
+      "vt_status": "demo",
+      "reasons": [
+        "SURICATA_ALERT",
+        "VT_MALICIOUS"
+      ],
+      "dns_points": 3,
+      "alert_points": 10,
+      "vt_points": 4,
+      "risk_score": 17,
+      "risk_level": "low",
+      "notification_status": "not_required",
+      "action": "log"
+    },
+    {
+      "ip": "203.0.113.50",
+      "observed_in_log": true,
+      "dns_count": 11,
+      "peak_dns_per_minute": 11,
+      "alert_count": 0,
+      "max_alert_severity": 0,
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "vt_status": "demo",
+      "reasons": [
+        "DNS_SPIKE"
+      ],
+      "dns_points": 16,
+      "alert_points": 0,
+      "vt_points": 0,
+      "risk_score": 16,
+      "risk_level": "low",
+      "notification_status": "not_required",
+      "action": "log"
+    }
+  ]
+}

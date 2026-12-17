@@ -1,0 +1,92 @@
+{
+  "192.0.2.10": {
+    "data": {
+      "type": "ip_address",
+      "id": "192.0.2.10",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 12,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  },
+  "192.0.2.20": {
+    "data": {
+      "type": "ip_address",
+      "id": "192.0.2.20",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 5,
+          "suspicious": 4,
+          "harmless": 61,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  },
+  "198.51.100.30": {
+    "data": {
+      "type": "ip_address",
+      "id": "198.51.100.30",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0,
+          "suspicious": 1,
+          "harmless": 69,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  },
+  "198.51.100.40": {
+    "data": {
+      "type": "ip_address",
+      "id": "198.51.100.40",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 1,
+          "suspicious": 0,
+          "harmless": 69,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  },
+  "203.0.113.50": {
+    "data": {
+      "type": "ip_address",
+      "id": "203.0.113.50",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 70,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  },
+  "203.0.113.60": {
+    "data": {
+      "type": "ip_address",
+      "id": "203.0.113.60",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 70,
+          "undetected": 10,
+          "timeout": 0
+        }
+      }
+    }
+  }
+}

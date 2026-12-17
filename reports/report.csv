@@ -1,0 +1,6 @@
+﻿mode,ip,observed_in_log,dns_count,peak_dns_per_minute,alert_count,max_alert_severity,vt_malicious,vt_suspicious,vt_status,reasons,dns_points,alert_points,vt_points,risk_score,risk_level,action,notification_status
+demo,192.0.2.10,True,23,20,1,1,12,0,demo,"DNS_SPIKE, SURICATA_ALERT, VT_MALICIOUS",30,30,40,100,critical,simulate_block_and_notify,simulated
+demo,192.0.2.20,True,16,12,1,2,5,4,demo,"DNS_SPIKE, SURICATA_ALERT, VT_MALICIOUS, VT_SUSPICIOUS",18,20,28,66,high,notify,simulated
+demo,198.51.100.30,True,12,10,1,2,0,1,demo,"DNS_SPIKE, SURICATA_ALERT",15,20,2,37,medium,manual_review,not_required
+demo,198.51.100.40,True,3,2,1,3,1,0,demo,"SURICATA_ALERT, VT_MALICIOUS",3,10,4,17,low,log,not_required
+demo,203.0.113.50,True,11,11,0,0,0,0,demo,DNS_SPIKE,16,0,0,16,low,log,not_required

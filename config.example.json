@@ -1,0 +1,19 @@
+{
+  "log_path": "data/suricata.log",
+  "demo_vt_path": "data/virustotal_demo.json",
+  "demo_output": "reports",
+  "live_output": "private/live",
+  "dns_threshold": 10,
+  "malicious_threshold": 1,
+  "suspicious_threshold": 2,
+  "timeout": 10,
+  "max_api_checks": 3,
+  "live_ips": [
+    "8.8.8.8",
+    "1.1.1.1"
+  ],
+  "vt_api_key": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "live_log_path": "data/live_example.log"
+}

@@ -1,0 +1,30 @@
+test_dns_uses_minutes_not_total (test_monitor.AnalysisTests.test_dns_uses_minutes_not_total) ... ok
+test_ip_correlation (test_monitor.AnalysisTests.test_ip_correlation) ... ok
+test_missing_log_preserves_reputation_threat (test_monitor.AnalysisTests.test_missing_log_preserves_reputation_threat) ... ok
+test_missing_reputation_preserves_log_threat (test_monitor.AnalysisTests.test_missing_reputation_preserves_log_threat) ... ok
+test_risk_formula_and_limit (test_monitor.AnalysisTests.test_risk_formula_and_limit) ... ok
+test_risk_level_boundaries (test_monitor.AnalysisTests.test_risk_level_boundaries) ... ok
+test_actions_for_all_levels (test_monitor.ResponseTests.test_actions_for_all_levels) ... [DEMO] 192.0.2.1 | Высокий риск: 60/100 | Уведомление
+[DEMO] 192.0.2.1 | Критический риск: 90/100 | Имитация блокировки IP
+ok
+test_telegram_api (test_monitor.ResponseTests.test_telegram_api) ... ok
+test_corrupted_lines_and_dns_response (test_monitor.SourceTests.test_corrupted_lines_and_dns_response) ... Suricata: пропущена строка 1
+Suricata: пропущена строка 2
+ok
+test_live_checks_only_allowed_observed_ips (test_monitor.SourceTests.test_live_checks_only_allowed_observed_ips) ... ok
+test_missing_log (test_monitor.SourceTests.test_missing_log) ... Suricata: журнал недоступен.
+ok
+test_vt_429_stops_further_requests (test_monitor.SourceTests.test_vt_429_stops_further_requests) ... VirusTotal: непубличный IP пропущен.
+VirusTotal: превышен лимит запросов (429).
+ok
+test_vt_invalid_response (test_monitor.SourceTests.test_vt_invalid_response) ... VirusTotal: некорректный ответ.
+ok
+test_vt_success_and_request (test_monitor.SourceTests.test_vt_success_and_request) ... ok
+test_vt_timeout_and_connection (test_monitor.SourceTests.test_vt_timeout_and_connection) ... VirusTotal: превышено время ожидания.
+VirusTotal: ошибка HTTP или соединения.
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.016s
+
+OK
